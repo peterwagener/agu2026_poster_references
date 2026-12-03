@@ -40,8 +40,7 @@ Baker Creek: https://www.frdr-dfdr.ca/repo/dataset/03bf5737-0329-4bc0-877b-d7b8d
 
 Reynolds Creek: https://ars-usda.app.box.com/s/4jwgmxyxb8vacosvp1t5sdlibdc5qxoe/folder/328086273004
 
-Sleepers River: https://www.sciencebase.gov/catalog/item/62d19f4cd34e87fffb2d4d3a and https://www.usgs.gov/centers/new-england-water-science-center/science/sleepers-river-
-research-watershed#data
+Sleepers River: https://www.sciencebase.gov/catalog/item/62d19f4cd34e87fffb2d4d3a and https://www.usgs.gov/centers/new-england-water-science-center/science/sleepers-river-research-watershed#data
 
 Hubbard Brook: http://hubbardbrook.org/data-catalog/
 
